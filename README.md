@@ -5,7 +5,7 @@ A wireless, battery-powered prototype that estimates blood glucose **without a f
 Built by students at Alexandria University.
 
 > 🎥 **Project video:** https://youtu.be/mwEOXY9mrv4
-> 🧪 **Try the recorder without hardware:** [[Live demo (simulated sensor)](https://FayrouzYassin.github.io/ppg-recorder-esp32/)](https://YOUR-USERNAME.github.io/ppg-recorder-esp32/)
+
 
 
 
