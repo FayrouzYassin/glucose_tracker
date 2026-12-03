@@ -5,8 +5,7 @@ A wireless, battery-powered prototype that estimates blood glucose **without a f
 Built by students at Alexandria University.
 
 > 🎥 **Project video:** https://youtu.be/mwEOXY9mrv4
-
-
+> > **DEM0** https://claude.ai/artifact/9D6LtzUB9nkayNQKnzBzRb
 
 
 ## Why this project
